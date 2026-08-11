@@ -23,24 +23,32 @@
 
 body {
   /* TODO: background-color */
+  background-color:rgba(0, 255, 255, 0.5)
 }
 
 #topo {
   /* TODO: background-color */
+  background-color:beige
 }
 
 h1 {
   /* TODO: text-align: center */
+  text-align: center
 }
 
 .cargo {
   /* TODO: font-weight: bold OU font-style: italic */
+  font-style: italic
 }
 
 .cartao {
   /* TODO: padding, border e margin */
+  padding:8px;
+  border:12px;
+  margin:7px
 }
 
 .btn {
   /* TODO: background-color */
+  background-color:cornflowerblue
 }
